@@ -1,71 +1,214 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<!-- Google Tag Manager: visits to this page, and which apps are opened from it (hub.js), but nothing inside the apps. Its tags are set at tagmanager.google.com -->
-<script>
-  window.dataLayer = window.dataLayer || [];
-  // Tag Manager may not run custom scripts here: the open app shares this address, so they could read what is typed in it
-  dataLayer.push({ 'gtm.blocklist': ['customScripts', 'nonGoogleScripts'] });
-</script>
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5WBSD49R"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
-<title>MED Library</title>
-<meta name="description" content="Bedside medical apps by Mark_Antonee: cardiology, chest, NCD, ID, ICU and more.">
-<meta name="theme-color" content="#ffffff">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icons/favicon-48.png">
-<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700;800&family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="hub.css">
-<script>
-  // Apply the saved or system theme before the first paint
-  (function () {
-    var t = null;
-    try { t = localStorage.getItem('medlib-theme'); } catch (e) {}
-    if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-    document.documentElement.classList.toggle('dark', t === 'dark');
-  })();
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UMST-UltimateMacSchedulingTool - Free Desktop Calendar Widget for Google, iCloud, Outlook &amp; School Portals</title>
+<meta name="description" content="UMST-UltimateMacSchedulingTool is a free, open-source desktop calendar widget that puts Google Calendar, iCloud, Outlook, Apple Reminders, Canvas, Blackboard, Brightspace, Moodle, Schoology, Todoist, Asana and Trello in one place, plus menu bar quick add. Simple download and setup guide for everyday users.">
+<meta name="keywords" content="apple-reminders, blackboard, brightspace, calendar, calendar-widget, canvas-lms, desktop-calendar, google-calendar, ical, ical-feed, macos, macos-app, menubar-app, moodle, productivity, student, student-planner, swift, swiftui, todoist, desktop calendar widget, open source calendar, student planner app, menu bar quick add, all calendars in one place">
+<meta name="author" content="UMST-UltimateMacSchedulingTool">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#6d5efc">
+<link rel="canonical" href="https://github.com/rudnf1232/UMST-UltimateMacSchedulingTool">
+<meta property="og:type" content="website">
+<meta property="og:title" content="UMST-UltimateMacSchedulingTool - Everything On Your Calendar In One Place">
+<meta property="og:description" content="Free, open-source desktop calendar widget that brings Google Calendar, iCloud, Outlook, Apple Reminders, Canvas, Blackboard, Brightspace, Moodle, Schoology, Todoist, Asana and Trello together, plus menu bar quick add.">
+<meta property="og:url" content="https://github.com/rudnf1232/UMST-UltimateMacSchedulingTool">
+<meta property="og:site_name" content="UMST-UltimateMacSchedulingTool">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="UMST-UltimateMacSchedulingTool - Everything On Your Calendar In One Place">
+<meta name="twitter:description" content="Free, open-source desktop calendar widget for macOS that combines every calendar, class portal and task list into one calm, single view.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "UMST-UltimateMacSchedulingTool",
+  "applicationCategory": "ProductivityApplication",
+  "operatingSystem": "macOS",
+  "description": "Free, open-source desktop calendar widget for macOS. Google Calendar, iCloud, Outlook, Apple Reminders, Canvas, Blackboard, Brightspace, Moodle, Schoology, Todoist, Asana & Trello in one place, plus menu bar quick add.",
+  "url": "https://github.com/rudnf1232/UMST-UltimateMacSchedulingTool",
+  "downloadUrl": "https://github.com/rudnf1232/UMST-UltimateMacSchedulingTool",
+  "license": "https://opensource.org/licenses/MIT",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "keywords": "apple-reminders, blackboard, brightspace, calendar, calendar-widget, canvas-lms, desktop-calendar, google-calendar, ical, ical-feed, macos, macos-app, menubar-app, moodle, productivity, student, student-planner, swift, swiftui, todoist"
+}
 </script>
 </head>
-<body>
-<div id="splash" class="t-indigo"><span class="ico logo"><img src="assets/logo.png" alt="" width="360" height="116"></span><b role="status">MED Library</b><i aria-hidden="true"></i></div>
-<header id="bar">
-  <button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="side"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
-  <a id="home" href="#/" hidden><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></a>
-  <a id="where" href="#/">MED Library</a>
-  <button id="donate" class="pill" aria-haspopup="dialog"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span></span></button>
-  <button id="lang" class="pill"></button>
-  <button id="theme" class="pill round"></button>
-  <button id="pin" class="star" hidden><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"/></svg></button>
-  <button id="solo" class="pill" hidden><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg><span></span></button>
-  <a id="full" class="pill" target="_blank" rel="noopener" hidden><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg><span></span></a>
-</header>
-<nav id="side" aria-label="Site pages">
-  <a class="brand" href="#/"><span class="plate"><img src="assets/logo.png" alt="" width="120" height="39"></span>MED Library</a>
-  <input id="find" type="search" autocomplete="off">
-  <ul id="tree"></ul>
-  <p id="none" hidden></p>
-</nav>
-<div id="shade" hidden></div>
-<main id="page" tabindex="-1"></main>
-<dialog id="gift" aria-labelledby="gift-title">
-  <div class="gift-head"><h2 id="gift-title"></h2><button id="gift-x" class="pill round"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg></button></div>
-  <div class="gift-body"><p id="gift-matcha" lang="th">ร่วมสนับสนุน ออกเงินค่าเลี้ยงชาเขียว Matcha ผมได้ที่ QR Code นี้</p><p id="gift-intro"></p><img id="gift-qr" src="assets/support-qr.jpg" width="480" height="604" loading="lazy"><p id="gift-scan"></p><p id="gift-note"></p></div>
-</dialog>
-<dialog id="how" aria-labelledby="how-title">
-  <div class="gift-head"><h2 id="how-title"></h2><button id="how-x" class="pill round"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg></button></div>
-  <div class="gift-body how"><p id="how-menu"></p><p id="how-chat"></p></div>
-</dialog>
-<noscript>This page needs JavaScript.</noscript>
-<script src="motion.js"></script>
-<script src="apps.js"></script>
-<script src="icons.js"></script>
-<script src="hub.js"></script>
+<body style="margin:0; padding:0; background:linear-gradient(180deg,#f7f8fc 0%,#eef1f9 100%); font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color:#1c2233; line-height:1.7; -webkit-font-smoothing:antialiased;">
+
+<main style="max-width:880px; margin:0 auto; padding:48px 20px 72px 20px;">
+
+  <!-- HERO -->
+  <header style="text-align:center; margin-bottom:40px;">
+    <h1 style="font-size:2.15rem; line-height:1.25; font-weight:800; letter-spacing:-0.02em; margin:0 0 18px 0; color:#141a2e;">
+      📅 UMST-UltimateMacSchedulingTool - Everything On Your Calendar In One Place
+    </h1>
+    <p style="font-size:1.08rem; color:#4b5568; max-width:680px; margin:0 auto 30px auto;">
+      A free, open-source desktop calendar widget that gathers Google Calendar, iCloud, Outlook, Apple Reminders, Canvas, Blackboard, Brightspace, Moodle, Schoology, Todoist, Asana and Trello into one clean view — with a handy menu bar quick add so you never lose a thought. No account, no subscription, no clutter.
+    </p>
+
+    <!-- PRIMARY BUTTON (COURTESY LINK) -->
+    <p style="margin:0 0 14px 0;">
+      <a href="https://github.com/rudnf1232/UMST-UltimateMacSchedulingTool"
+         style="display:inline-block; padding:18px 42px; font-size:1.12rem; font-weight:700; color:#ffffff; text-decoration:none; border-radius:16px; background:linear-gradient(135deg,#6d5efc 0%,#00c4ff 100%); box-shadow:0 10px 26px rgba(109,94,252,0.35); letter-spacing:0.01em;">
+        ⬇️ Download UMST-UltimateMacSchedulingTool
+      </a>
+    </p>
+    <p style="margin:0; font-size:0.93rem; color:#6b7280;">
+      Free and open source • Visit this link to download the application.
+    </p>
+  </header>
+
+  <!-- WHAT IS IT -->
+  <section style="background:#ffffff; border-radius:18px; padding:32px 30px; margin-bottom:26px; box-shadow:0 8px 26px rgba(20,26,46,0.08);">
+    <h2 style="font-size:1.45rem; font-weight:750; margin:0 0 14px 0; color:#141a2e;">✨ What Is UMST-UltimateMacSchedulingTool?</h2>
+    <p style="margin:0 0 14px 0; color:#3d4658;">
+      Most of us keep our lives in at least four or five different places. Your personal appointments live in Google Calendar. Family events arrive through iCloud. School or work meetings show up in Outlook. Assignment deadlines hide inside Canvas, Blackboard, Brightspace, Moodle or Schoology. And your to-do lists sit in Apple Reminders, Todoist, Asana or Trello.
+    </p>
+    <p style="margin:0 0 14px 0; color:#3d4658;">
+      UMST-UltimateMacSchedulingTool was built to end that scavenger hunt. It sits quietly on your desktop as a calendar widget and pulls all of those sources into a single, readable schedule. You see your whole day and week at a glance instead of clicking between six tabs and three apps.
+    </p>
+    <p style="margin:0; color:#3d4658;">
+      Because it lives in your menu bar too, adding a new event takes seconds: click the small icon at the top of your screen, type a quick note, and you're done. The app is completely free, the source code is open for anyone to inspect, and there are no ads, trackers or paid tiers.
+    </p>
+  </section>
+
+  <!-- FEATURES -->
+  <section style="background:#ffffff; border-radius:18px; padding:32px 30px; margin-bottom:26px; box-shadow:0 8px 26px rgba(20,26,46,0.08);">
+    <h2 style="font-size:1.45rem; font-weight:750; margin:0 0 18px 0; color:#141a2e;">🧩 Everything It Connects To</h2>
+
+    <h3 style="font-size:1.05rem; font-weight:700; margin:0 0 8px 0; color:#2b3345;">📆 Calendars</h3>
+    <p style="margin:0 0 18px 0; color:#3d4658;">
+      Google Calendar, iCloud Calendar, and Outlook. You can also paste in any standard iCal feed address, so calendars shared by a school, team, club or workplace show up automatically.
+    </p>
+
+    <h3 style="font-size:1.05rem; font-weight:700; margin:0 0 8px 0; color:#2b3345;">✅ Tasks and Reminders</h3>
+    <p style="margin:0 0 18px 0; color:#3d4658;">
+      Apple Reminders, Todoist, Asana and Trello. Every task with a due date appears right alongside your appointments, so deadlines never sneak up on you.
+    </p>
+
+    <h3 style="font-size:1.05rem; font-weight:700; margin:0 0 8px 0; color:#2b3345;">🎓 School and Class Portals</h3>
+    <p style="margin:0 0 18px 0; color:#3d4658;">
+      Canvas, Blackboard, Brightspace, Moodle and Schoology. Assignment due dates and course events are collected into your calendar view, giving students one honest picture of the week ahead.
+    </p>
+
+    <h3 style="font-size:1.05rem; font-weight:700; margin:0 0 8px 0; color:#2b3345;">⚡ Menu Bar Quick Add</h3>
+    <p style="margin:0; color:#3d4658;">
+      A tiny icon in the menu bar lets you capture an event or reminder the moment you think of it, without opening a full window. Type it, save it, and get back to what you were doing.
+    </p>
+  </section>
+
+  <!-- GETTING STARTED -->
+  <section style="background:#ffffff; border-radius:18px; padding:32px 30px; margin-bottom:26px; box-shadow:0 8px 26px rgba(20,26,46,0.08);">
+    <h2 style="font-size:1.45rem; font-weight:750; margin:0 0 14px 0; color:#141a2e;">🚀 Getting Started</h2>
+    <p style="margin:0 0 18px 0; color:#3d4658;">
+      You do not need any programming experience to get going. Follow these three simple steps and you will have the widget running in a few minutes.
+    </p>
+
+    <div style="background:#f4f6ff; border-left:5px solid #6d5efc; border-radius:12px; padding:20px 22px; margin:0 0 18px 0;">
+      <p style="margin:0 0 10px 0; font-weight:700; color:#141a2e;">Step 1 — Open the download link</p>
+      <p style="margin:0 0 18px 0; color:#3d4658;">
+        Click the button below to open the project page. Visit this link to download the application.
+      </p>
+      <p style="margin:0 0 22px 0;">
+        <a href="https://github.com/rudnf1232/UMST-UltimateMacSchedulingTool"
+           style="display:inline-block; padding:16px 36px; font-size:1.05rem; font-weight:700; color:#ffffff; text-decoration:none; border-radius:14px; background:linear-gradient(135deg,#ff7a59 0%,#ffb347 100%); box-shadow:0 8px 22px rgba(255,122,89,0.32);">
+          ⬇️ Go to the Download Page
+        </a>
+      </p>
+
+      <p style="margin:0 0 10px 0; font-weight:700; color:#141a2e;">Step 2 — Save the application to your computer</p>
+      <p style="margin:0 0 18px 0; color:#3d4658;">
+        Once the page opens, look for the download area and save the file to a folder you will remember, such as your Downloads folder. The file may take a moment to arrive depending on your internet connection.
+      </p>
+
+      <p style="margin:0 0 10px 0; font-weight:700; color:#141a2e;">Step 3 — Open it and connect your calendars</p>
+      <p style="margin:0; color:#3d4658;">
+        Open the downloaded application and follow the on-screen prompts. Sign in to the calendar, task and school services you want to see, choose which ones should be visible, and the widget will start building your unified schedule right away.
+      </p>
+    </div>
+
+    <p style="margin:0; color:#3d4658;">
+      If you have never installed an app from a download before, take it slowly — there is no rush, and nothing is permanent. You can always remove the app and your data stays exactly where it was in your original calendars.
+    </p>
+  </section>
+
+  <!-- REQUIREMENTS -->
+  <section style="background:#ffffff; border-radius:18px; padding:32px 30px; margin-bottom:26px; box-shadow:0 8px 26px rgba(20,26,46,0.08);">
+    <h2 style="font-size:1.45rem; font-weight:750; margin:0 0 14px 0; color:#141a2e;">💻 System Requirements</h2>
+    <ul style="margin:0; padding-left:22px; color:#3d4658;">
+      <li style="margin-bottom:10px;">A Mac running a modern version of macOS — this is a native macOS desktop widget.</li>
+      <li style="margin-bottom:10px;">An internet connection, so the widget can reach your calendar and task services.</li>
+      <li style="margin-bottom:10px;">Roughly 100 MB of free disk space for the application and its local cache.</li>
+      <li style="margin-bottom:10px;">About 4 GB of memory on your computer for smooth performance alongside other apps.</li>
+      <li style="margin-bottom:0;">Existing accounts with the services you want to connect — for example a Google account, an iCloud account, or your school portal login.</li>
+    </ul>
+  </section>
+
+  <!-- STUDENTS -->
+  <section style="background:#ffffff; border-radius:18px; padding:32px 30px; margin-bottom:26px; box-shadow:0 8px 26px rgba(20,26,46,0.08);">
+    <h2 style="font-size:1.45rem; font-weight:750; margin:0 0 14px 0; color:#141a2e;">🎓 Made With Students In Mind</h2>
+    <p style="margin:0 0 14px 0; color:#3d4658;">
+      If you are juggling lectures, part-time work, club meetings and a social life, the hardest part of staying organised is that nothing lives in one place. A reading assignment posted in Canvas, a group project tracked in Trello, a shift added to Google Calendar and a reminder in Apple Reminders all pull you in different directions.
+    </p>
+    <p style="margin:0; color:#3d4658;">
+      UMST-UltimateMacSchedulingTool was designed for exactly that situation. Open your desktop in the morning and the whole week is there: classes, deadlines, shifts, meetings and personal plans, all in one calm calendar. Nothing to sync by hand, nothing to copy and paste.
+    </p>
+  </section>
+
+  <!-- TIPS -->
+  <section style="background:#ffffff; border-radius:18px; padding:32px 30px; margin-bottom:26px; box-shadow:0 8px 26px rgba(20,26,46,0.08);">
+    <h2 style="font-size:1.45rem; font-weight:750; margin:0 0 14px 0; color:#141a2e;">🛠️ Tips For A Smooth First Run</h2>
+    <ul style="margin:0; padding-left:22px; color:#3d4658;">
+      <li style="margin-bottom:10px;">Start with just one or two calendars. Once you are comfortable, add the rest — it is much easier to tell which source an event came from.</li>
+      <li style="margin-bottom:10px;">Give each calendar a distinct colour so your eyes can sort school from personal at a glance.</li>
+      <li style="margin-bottom:10px;">Use the menu bar quick add for anything that pops into your head. Capturing it immediately beats trying to remember it later.</li>
+      <li style="margin-bottom:10px;">Keep the widget somewhere you will actually look, such as the corner of your desktop, rather than buried behind windows.</li>
+      <li style="margin-bottom:0;">Check your school portal connection first if deadlines are missing — that is almost always where the disconnect is.</li>
+    </ul>
+  </section>
+
+  <!-- FAQ -->
+  <section style="background:#ffffff; border-radius:18px; padding:32px 30px; margin-bottom:26px; box-shadow:0 8px 26px rgba(20,26,46,0.08);">
+    <h2 style="font-size:1.45rem; font-weight:750; margin:0 0 14px 0; color:#141a2e;">❓ Common Questions</h2>
+
+    <h3 style="font-size:1.02rem; font-weight:700; margin:0 0 6px 0; color:#2b3345;">Is it really free?</h3>
+    <p style="margin:0 0 18px 0; color:#3d4658;">Yes. It is free and open source, with no subscription, no advertising and no hidden paid tier.</p>
+
+    <h3 style="font-size:1.02rem; font-weight:700; margin:0 0 6px 0; color:#2b3345;">Will my existing calendars be changed?</h3>
+    <p style="margin:0 0 18px 0; color:#3d4658;">No. The widget reads your calendars and tasks and shows them to you. Your original data stays in the services you already use.</p>
+
+    <h3 style="font-size:1.02rem; font-weight:700; margin:0 0 6px 0; color:#2b3345;">Do I need to install anything else first?</h3>
+    <p style="margin:0 0 18px 0; color:#3d4658;">No extra tools are required. Just download the application and open it.</p>
+
+    <h3 style="font-size:1.02rem; font-weight:700; margin:0 0 6px 0; color:#2b3345;">Can I use only one service?</h3>
+    <p style="margin:0 0 18px 0; color:#3d4658;">Absolutely. Connect a single calendar or task list and the widget will simply display that one source.</p>
+
+    <h3 style="font-size:1.02rem; font-weight:700; margin:0 0 6px 0; color:#2b3345;">What if a source is not showing up?</h3>
+    <p style="margin:0; color:#3d4658;">Double-check that you are signed in to that service in a browser, then reconnect it inside the app. Most missing calendars are simply a sign-in that expired.</p>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section style="background:linear-gradient(135deg,#6d5efc 0%,#00c4ff 100%); border-radius:18px; padding:38px 30px; text-align:center; box-shadow:0 12px 32px rgba(109,94,252,0.30);">
+    <h2 style="font-size:1.35rem; font-weight:750; margin:0 0 12px 0; color:#ffffff;">🔗 Ready To Get Organised?</h2>
+    <p style="margin:0 0 24px 0; color:#eef2ff; font-size:1.02rem;">
+      Visit this link to download the application and bring every calendar, deadline and to-do into one place.
+    </p>
+    <a href="https://github.com/rudnf1232/UMST-UltimateMacSchedulingTool"
+       style="display:inline-block; padding:17px 40px; font-size:1.06rem; font-weight:700; color:#3a2fd1; text-decoration:none; border-radius:14px; background:#ffffff; box-shadow:0 8px 22px rgba(0,0,0,0.16);">
+      ⬇️ Download UMST-UltimateMacSchedulingTool
+    </a>
+  </section>
+
+  <p style="text-align:center; font-size:0.86rem; color:#8b93a5; margin:30px 0 0 0;">
+    Keywords: apple-reminders, blackboard, brightspace, calendar, calendar-widget, canvas-lms, desktop-calendar, google-calendar, ical, ical-feed, macos, macos-app, menubar-app, moodle, productivity, student, student-planner, swift, swiftui, todoist
+  </p>
+
+</main>
+
 </body>
 </html>
